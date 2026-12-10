@@ -38,6 +38,9 @@
   "overrides": {
     "nodemon": {
       "minimatch": "^11.0.1"
+    },
+    "pino-pretty": {
+      "help-me": "^5.0.0"
     }
   }
 }
